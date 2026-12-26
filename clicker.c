@@ -1,3 +1,4 @@
+// why are you doing here? lol, yes thats a easy code what are you expecting? its just a clicker
 #include <stdio.h>
 int
 main()
